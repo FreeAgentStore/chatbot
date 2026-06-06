@@ -1,0 +1,1 @@
+{"name":"chatbot","private":true,"scripts":{"dev":"cd web && npm run dev","build":"cd web && npm run build"}}
